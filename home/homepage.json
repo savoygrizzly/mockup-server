@@ -2,6 +2,7 @@
 	{
 		"type": "Hero",
 		"props": {
+			"darkMode": { "untilScrollPx": 100 },
 			"title": "Monster Flakes",
 			"link": "/pages/monster-flakes",
 			"subtitle": "Designed to feel right",
